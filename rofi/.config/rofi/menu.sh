@@ -24,7 +24,7 @@ wallpapers() {
       name=$(basename "$file")
       thumb="$thumbs/$name.png"
       [ "$thumb" -nt "$file" ] ||
-        magick "$file" -thumbnail 400x225^ -gravity center -extent 400x225 "$thumb" 2>/dev/null
+        magick "$file" -thumbnail 256x144^ -gravity center -extent 256x144 "$thumb" 2>/dev/null
       printf '%s\0icon\x1f%s\n' "$name" "$thumb"
     done |
     rofi -dmenu -show-icons -i -no-custom -p "" \
@@ -57,7 +57,7 @@ system() {
 
 while true; do
   choice=$(printf '1 - Apps\n2 - Files\n3 - Papes\n4 - System' \
-           | rofi -dmenu -i -no-custom -p "Menu" \
+           | rofi -dmenu -i -no-custom -auto-select -p "Menu" \
                   -theme-str 'inputbar {enabled: false;} listview {lines: 4;}') || exit 0
   case $choice in
     *Apps)  rofi -show drun -show-icons -theme-str 'entry {placeholder: "Run...";}  window {width: 48ch;}' && exit 0 ;;
