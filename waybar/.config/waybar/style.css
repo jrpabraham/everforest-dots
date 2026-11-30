@@ -117,13 +117,13 @@
     color: @purple;
 }
 
-/* Wallpapers */
+/* Displays */
 
-#custom-wallpaper {
+#custom-display {
   font-size: 24px;
 }
 
-#custom-wallpaper:hover {
+#custom-display:hover {
     color: @aqua;
 }
 
@@ -166,7 +166,7 @@
 #mpris,
 #bluetooth,
 #network,
-#custom-wallpaper,
+#custom-display,
 #cpu,
 #battery,
 #idle_inhibitor {

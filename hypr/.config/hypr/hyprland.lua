@@ -14,26 +14,13 @@ hl.on("hyprland.start", function ()
 
 -- Set to always mirror external display
 
-hl.monitor({
-    output   = "eDP-1",
-    mode     = "preferred",
-    position = "auto",
-    scale    = "auto",
-    mirror   = "HDMI-A-1",
-})
-
-hl.monitor({
-    output   = "HDMI-A-1",
-    mode     = "preferred",
-    position = "auto",
-    scale    = "auto",
-})
+require("hyprmon")
 
 -- Move all workspaces to primary display
 
-for i = 1, 10 do
-    hl.workspace_rule({ workspace = tostring(i), monitor = "HDMI-A-1" })
-end
+-- for i = 1, 10 do
+--     hl.workspace_rule({ workspace = tostring(i), monitor = "HDMI-A-1" })
+-- end
 
 -----------------
 -- Environment --
@@ -198,4 +185,3 @@ hl.config({
     hide_on_key_press = true,
   },
 })
-

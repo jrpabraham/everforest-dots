@@ -12,6 +12,7 @@
     "bluetooth",
     "network",
     "cpu",
+    "custom/display",
     "idle_inhibitor",
     "battery"
   ],
@@ -128,6 +129,12 @@
       "children-class": "tray-group-item"
     },
     "modules": ["custom/expand-icon", "tray"]
+  },
+    "custom/display": {
+    "format": "󰍹",
+    "tooltip": true,
+    "tooltip-format": "Manage displays",
+    "on-click": "xdg-terminal-exec hyprmon"
   },
   "custom/wallpaper": {
     "format": "",
